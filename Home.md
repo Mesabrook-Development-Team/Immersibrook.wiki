@@ -1,0 +1,21 @@
+<img src="https://i.imgur.com/IjUpj42.png" width="500">
+
+***
+# Welcome to the Immersibrook Wiki!
+
+### Blocks
+* Floor Tiles
+* Ceiling Panels
+* Food Cubes
+
+### Items
+* Safety Vests
+* Night Vision Goggles
+* First Aid Kit
+* Sods
+* Levi's Ban Hammer
+* Cane of Distinction
+* Music Discs
+
+### Recipes
+* Coming Soon
