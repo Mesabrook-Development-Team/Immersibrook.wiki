@@ -4,7 +4,7 @@
 # Welcome to the Immersibrook Wiki!
 
 ### Blocks
-* Floor Tiles
+* [Floor Tiles](https://github.com/RavenholmZombie/Immersibrook/wiki/Floor-Tiles)
 * Ceiling Panels
 * Food Cubes
 
