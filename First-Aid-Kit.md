@@ -12,4 +12,4 @@ If you attempt using the kit while in Creative Mode, you will get a chat message
 ### Crafting
 <img src="https://i.imgur.com/d05eyg4.png" width="300">
 
-To craft a First Aid Kit, you need Green and white Plastic and a Golden Apple.
+To craft a First Aid Kit, you need Green and White Plastic and a Golden Apple.
