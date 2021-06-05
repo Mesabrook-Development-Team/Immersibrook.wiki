@@ -6,7 +6,7 @@
 ### Blocks
 * [Floor Tiles](https://github.com/RavenholmZombie/Immersibrook/wiki/Floor-Tiles)
 * [Ceiling Panels](https://github.com/RavenholmZombie/Immersibrook/wiki/Ceiling-Panels)
-* Food Cubes
+* [Food Cubes](https://github.com/RavenholmZombie/Immersibrook/wiki/Food-Cubes)
 
 ### Items
 * Safety Vests
