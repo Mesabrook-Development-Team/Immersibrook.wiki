@@ -5,7 +5,7 @@
 
 ### Blocks
 * [Floor Tiles](https://github.com/RavenholmZombie/Immersibrook/wiki/Floor-Tiles)
-* Ceiling Panels
+* [Ceiling Panels](https://github.com/RavenholmZombie/Immersibrook/wiki/Ceiling-Panels)
 * Food Cubes
 
 ### Items
