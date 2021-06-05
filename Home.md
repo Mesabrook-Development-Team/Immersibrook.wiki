@@ -18,4 +18,4 @@
 * Music Discs
 
 ### Recipes
-* Coming Soon
+* Coming Soon. In the meantime, please use JEI to find Immersibrook's recipes.
