@@ -13,7 +13,7 @@
 * Night Vision Goggles
 * First Aid Kit
 * Sods
-* Levi's Ban Hammer
+* [Levi's Ban Hammer](https://github.com/RavenholmZombie/Immersibrook/wiki/Levi's-Ban-Hammer)
 * Cane of Distinction
 * Music Discs
 
