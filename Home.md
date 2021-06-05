@@ -11,7 +11,7 @@
 ### Items
 * [Safety Vests](https://github.com/RavenholmZombie/Immersibrook/wiki/Safety-Vests)
 * [Night Vision Goggles](https://github.com/RavenholmZombie/Immersibrook/wiki/Night-Vision-Goggles)
-* First Aid Kit
+* [First Aid Kit](https://github.com/RavenholmZombie/Immersibrook/wiki/First-Aid-Kit)
 * Sods
 * [Levi's Ban Hammer](https://github.com/RavenholmZombie/Immersibrook/wiki/Levi's-Ban-Hammer)
 * Cane of Distinction
