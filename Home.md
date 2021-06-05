@@ -14,7 +14,7 @@
 * [First Aid Kit](https://github.com/RavenholmZombie/Immersibrook/wiki/First-Aid-Kit)
 * [Sods](https://github.com/RavenholmZombie/Immersibrook/wiki/Sods)
 * [Levi's Ban Hammer](https://github.com/RavenholmZombie/Immersibrook/wiki/Levi's-Ban-Hammer)
-* Cane of Distinction
+* [Cane of Distinction](https://github.com/RavenholmZombie/Immersibrook/wiki/Cane-of-Distinction)
 * Music Discs
 
 ### Recipes
