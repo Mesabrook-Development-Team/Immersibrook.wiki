@@ -9,7 +9,7 @@
 * [Food Cubes](https://github.com/RavenholmZombie/Immersibrook/wiki/Food-Cubes)
 
 ### Items
-* Safety Vests
+* [Safety Vests](https://github.com/RavenholmZombie/Immersibrook/wiki/Safety-Vests)
 * Night Vision Goggles
 * First Aid Kit
 * Sods
