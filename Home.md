@@ -15,7 +15,7 @@
 * [Sods](https://github.com/RavenholmZombie/Immersibrook/wiki/Sods)
 * [Levi's Ban Hammer](https://github.com/RavenholmZombie/Immersibrook/wiki/Levi's-Ban-Hammer)
 * [Cane of Distinction](https://github.com/RavenholmZombie/Immersibrook/wiki/Cane-of-Distinction)
-* Music Discs
+* [Music Discs](https://github.com/RavenholmZombie/Immersibrook/wiki/Music-Discs)
 
 ### Recipes
 * Coming Soon. In the meantime, please use JEI to find Immersibrook's recipes.
