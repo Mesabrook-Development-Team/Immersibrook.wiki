@@ -18,4 +18,4 @@
 * [Music Discs](https://github.com/RavenholmZombie/Immersibrook/wiki/Music-Discs)
 
 ### Recipes
-* Coming Soon. In the meantime, please use JEI to find Immersibrook's recipes.
+* Use Just Enough Items to find recipes <img src="https://i.imgur.com/Jy6PJ7D.png" width="20">
