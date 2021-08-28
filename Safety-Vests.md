@@ -20,3 +20,9 @@ _T-GES Mineral Works, EMT, Iron River & Western, and Leviathan._
 
 Immersibrook also has special variants of Safety Vests for Mesabrook's various companies.
 If you want to request a special vest for your server company, please contact us.
+
+***
+
+### Controls
+
+With the release of 0.0.8, the Glowing effect given to the player while wearing a Safety Vest can be toggled on and off by pressing the V key.
