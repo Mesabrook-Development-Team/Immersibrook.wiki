@@ -40,3 +40,9 @@ _Recipe for the Night Vision Goggle Logic Board. It requires Diamonds, Gold Ingo
 <img src="https://i.imgur.com/8iAM1AG.png" width="300">
 
 _Recipe for the Night Vision Goggle Head Straps. It requires Gray and Black Plastic._
+
+***
+
+### Controls
+
+In version 0.0.8, the Night Vision effect given while wearing the Night Vision Goggles can be toggled on and off by pressing the SEMICOLON key.
