@@ -1,0 +1,51 @@
+**Q: Why is it called Immersibrook?**
+
+_A: Immersibrook is a contraction of the words Immersive and Mesabrook. The name was suggested by TrainDevil as a parody of the Immersive mod naming scheme that's become popular over the past few years (Immersive Engineering, Immersive Vehicles, etc)._
+
+***
+
+**Q: Will Immersibrook ever be made available on a platform like CurseForge?**
+
+_A: It is very unlikely that we will ever be able to release Immersibrook for use outside of the Mesabrook server. Immersibrook has a lot of features that most likely wouldn't function properly outside of the Mesabrook ecosystem._
+
+***
+
+**Q: Is Immersibrook open source?**
+
+_A: Yes._
+
+***
+
+**Q: Can I contribute to Immersibrook?**
+
+_A: Yes._
+
+***
+
+**Q: Can I use Immersibrook in my own modpack?**
+
+_A: You can, but Immersibrook may not function properly due to it having certain Mesabrook-specific features._
+
+***
+
+**Q: Where did you find the various floor textures?**
+
+_A: A lot of the floor textures were made in-house for use in Immersibrook. Others came from Google Images and are credited._
+
+***
+
+**Q: Why does Immersibrook have ranged chat?**
+
+_A: Mesabrook has a heavy emphasis on realism. You can't shout from your living room and have someone across the globe hear it without involving some kind of technology. Hence the ranged chat and smartphones._
+
+***
+
+**Q: I found a bug, how do I report it?**
+
+_A: Head over to the [Issues](https://github.com/RavenholmZombie/Immersibrook/issues) page and open a ticket._
+
+***
+
+**Q: Can I suggest new features for Immersibrook?**
+
+_A: We're currently not taking suggestions. In the future, we will allow suggestions._
