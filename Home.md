@@ -5,7 +5,7 @@
 
 ### Introduction
 * [About Immersibrook](https://github.com/RavenholmZombie/Immersibrook/wiki/About-Immersibrook)
-* [FAQ]()
+* [FAQ](https://github.com/RavenholmZombie/Immersibrook/wiki/Frequently-Asked-Questions)
 
 ### Blocks
 * [Floor Tiles](https://github.com/RavenholmZombie/Immersibrook/wiki/Floor-Tiles)
