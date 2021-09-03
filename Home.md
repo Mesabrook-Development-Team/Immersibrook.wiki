@@ -3,6 +3,10 @@
 ***
 # Welcome to the Immersibrook Wiki!
 
+### Introduction
+* [About Immersibrook](https://github.com/RavenholmZombie/Immersibrook/wiki/About-Immersibrook)
+* [FAQ]()
+
 ### Blocks
 * [Floor Tiles](https://github.com/RavenholmZombie/Immersibrook/wiki/Floor-Tiles)
 * [Ceiling Panels](https://github.com/RavenholmZombie/Immersibrook/wiki/Ceiling-Panels)
