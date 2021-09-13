@@ -1,11 +1,11 @@
-<img src="https://i.imgur.com/AHvI0pa.png" width="300">
-
-_A model showcasing how the Night Vision Goggles look when worn_
+<img src="https://i.imgur.com/SgaW1FR.png" width="200"> <img src="https://i.imgur.com/lyjhwey.gif" width="300">
 
 ***
 ## Night Vision Goggles
 
 Added in version 0.0.6.2, night vision goggles apply a constant Night Vision buff to the player when worn. The buff wears off immediately after they are removed.
+
+Night Vision Goggles will receive a new 3D model with the Fall 2021 Update (Immersibrook 1.0.0)
 
 ### Crafting
 
