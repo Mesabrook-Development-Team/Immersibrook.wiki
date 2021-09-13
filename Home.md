@@ -22,6 +22,7 @@
 * [Cane of Distinction](https://github.com/RavenholmZombie/Immersibrook/wiki/Cane-of-Distinction)
 * [Music Discs](https://github.com/RavenholmZombie/Immersibrook/wiki/Music-Discs)
 * [Smartphones](https://github.com/RavenholmZombie/Immersibrook/wiki/Smartphones)
+* [Hard Hat](https://github.com/RavenholmZombie/Immersibrook/wiki/Hard-Hat)
 
 ### Recipes
 * Use Just Enough Items to find recipes <img src="https://i.imgur.com/Jy6PJ7D.png" width="20">
