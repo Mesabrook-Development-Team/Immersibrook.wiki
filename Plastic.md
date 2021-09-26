@@ -12,6 +12,8 @@ Plastic comes in two main varieties:
 
 Storage blocks can also be crafted for both Raw and Processed Plastic in all sixteen Minecraft colors.
 
+All of Immersibrook's plastic is also in the Forge Ore Dictionary. [Click Here to view all Ore Dictionary entries for Immersibrook Plastic](https://github.com/RavenholmZombie/Immersibrook/blob/1.0.0/src/main/java/rz/mesabrook/wbtc/util/handlers/OreDictRegistry.java)
+
 ***
 ### Processed Plastic
 
