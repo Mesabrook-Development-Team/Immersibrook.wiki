@@ -7,6 +7,9 @@
 * [About Immersibrook](https://github.com/RavenholmZombie/Immersibrook/wiki/About-Immersibrook)
 * [FAQ](https://github.com/RavenholmZombie/Immersibrook/wiki/Frequently-Asked-Questions)
 
+### Materials
+* [Plastic](https://github.com/RavenholmZombie/Immersibrook/wiki/Plastic)
+
 ### Blocks
 * [Floor Tiles](https://github.com/RavenholmZombie/Immersibrook/wiki/Floor-Tiles)
 * [Ceiling Panels](https://github.com/RavenholmZombie/Immersibrook/wiki/Ceiling-Panels)
