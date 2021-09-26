@@ -9,4 +9,6 @@ Plastiglass (or Plexiglass) is a special type of transparent block added by the 
 
 Plastiglass Blocks are much stronger than regular Glass blocks, being able to withstand forces that would destroy regular Glass blocks.
 
-<img src="https://i.imgur.com/xREOZax.gif" width=300>
+### Plastiglass Panes
+
+Plastiglass Panes are stronger than regular Glass Panes but are weaker than full Plastiglass blocks.
