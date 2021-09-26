@@ -15,6 +15,7 @@
 * [Ceiling Panels](https://github.com/RavenholmZombie/Immersibrook/wiki/Ceiling-Panels)
 * [Food Cubes](https://github.com/RavenholmZombie/Immersibrook/wiki/Food-Cubes)
 * [Cell Antenna](https://github.com/RavenholmZombie/Immersibrook/wiki/Cell-Antenna)
+* [Plastiglass](https://github.com/RavenholmZombie/Immersibrook/wiki/Plastiglass)
 
 ### Items
 * [Safety Vests](https://github.com/RavenholmZombie/Immersibrook/wiki/Safety-Vests)
