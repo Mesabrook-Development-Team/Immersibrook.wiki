@@ -16,3 +16,9 @@ Trusses come in three variations, the Triangular Truss, Howe Truss, and Pratt Tr
 <img src="https://i.imgur.com/ECzayST.png" width=400>
 
 _An example of how Trusses can be used in buildings._
+
+### Baked Cheese Truss
+
+<img src="https://i.imgur.com/FNEmgUL.png">
+
+The Baked Cheese Truss is an edible item that's acquired by smelting a Triangular Cheese Truss in a Furnace.
