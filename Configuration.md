@@ -1,3 +1,5 @@
+## Notice: This page is outdated and will be updated once 1.0.0 is released.
+
 <img src="https://i.imgur.com/ZyZqKpt.png" width="800">
 
 _The default config_
