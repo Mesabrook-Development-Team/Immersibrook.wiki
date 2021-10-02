@@ -6,7 +6,7 @@ _A: Immersibrook is a contraction of the words Immersive and Mesabrook. The name
 
 **Q: Will Immersibrook ever be made available on a platform like CurseForge?**
 
-_A: It is very unlikely that we will ever be able to release Immersibrook for use outside of the Mesabrook server. Immersibrook has a lot of features that most likely wouldn't function properly outside of the Mesabrook ecosystem._
+_A: No. Immersibrook is dependent on Mesabrook's ecosystem to function._
 
 ***
 
