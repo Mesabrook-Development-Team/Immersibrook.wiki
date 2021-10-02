@@ -17,6 +17,7 @@
 * [Cell Antenna](https://github.com/RavenholmZombie/Immersibrook/wiki/Cell-Antenna)
 * [Plastiglass](https://github.com/RavenholmZombie/Immersibrook/wiki/Plastiglass)
 * [Trusses](https://github.com/RavenholmZombie/Immersibrook/wiki/Truss)
+* [Pillars and Columns](https://github.com/RavenholmZombie/Immersibrook/wiki/Pillars-and-Columns)
 
 ### Items
 * [Safety Vests](https://github.com/RavenholmZombie/Immersibrook/wiki/Safety-Vests)
