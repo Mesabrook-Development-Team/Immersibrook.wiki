@@ -5,7 +5,7 @@
 
 <img src="https://i.imgur.com/LIi27JZ.png" width=100>
 
-_The Minedroid mascot, name undetermined._
+_Maddalena Mux McMinedroid, Minedroid's mascot._
 
 Minedroid is the operating system that powers Immersibrook's smartphones.
 
