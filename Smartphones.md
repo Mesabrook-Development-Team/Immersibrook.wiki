@@ -1,4 +1,4 @@
-<img src="https://cdn.discordapp.com/attachments/744043384662130803/883168199733039154/smartphone1.gif" width=200>
+<img src="https://media.discordapp.net/attachments/863862539019485215/909483340011274300/smartphone_blue.gif?width=561&height=671" width=300>
 
 **Smartphone Model**
 
