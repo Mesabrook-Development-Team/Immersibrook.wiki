@@ -36,6 +36,8 @@ When a player turns on a new smartphone, they will be met by the Phone Activatio
 
 After the player selects their desired number, the words "Phone Activated" will appear briefly before taking the player to the Home Screen.
 
+**Note:** The player needs to be in range of a Cell Tower in order to successfully activate a Minedroid phone. Attempting to activate while out of coverage will return an error stating that the phone is out of range.
+
 ### Home Screen
 <img src="https://i.imgur.com/bvP9G4I.png" width=300>
 
