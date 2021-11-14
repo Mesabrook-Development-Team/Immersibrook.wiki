@@ -1,6 +1,4 @@
-<img src="https://media.discordapp.net/attachments/863862539019485215/909483340011274300/smartphone_blue.gif?width=561&height=671" width=300>
-
-**Smartphone Model**
+<img src="https://media.discordapp.net/attachments/863862539019485215/909483340011274300/smartphone_blue.gif?width=561&height=671" width=200>
 
 ***
 ## Smartphones
