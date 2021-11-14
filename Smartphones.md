@@ -16,7 +16,10 @@ Just like in real life, smartphones require a cellular connection and adequate r
 The worse your phone's reception gets, the more unreadable the messages you send and receive will become.
 
 ***
-### Apps
+### Software
+
+_(For more info, see [Minedroid](https://github.com/RavenholmZombie/Immersibrook/wiki/Minedroid))_
+
 As of version 1.0.0, Immersibrook smartphones have the following applications:
 * Phone App
 * Address Book App
