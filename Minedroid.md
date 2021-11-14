@@ -7,7 +7,7 @@
 
 _Maddalena Mux McMinedroid, Minedroid's mascot._
 
-Minedroid is the operating system that powers Immersibrook's smartphones.
+Minedroid is the operating system that powers Immersibrook's [smartphones](https://github.com/RavenholmZombie/Immersibrook/wiki/Smartphones).
 
 It is currently at version 0.1.2 and is expected to debut with the Late 2021 Update (formerly the Fall 2021 Update) later this year.
 
