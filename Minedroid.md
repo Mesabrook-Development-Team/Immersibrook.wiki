@@ -34,9 +34,7 @@ The following features are planned to debut with the Late 2021 Update:
 ### Activation
 When a player turns on a new smartphone, they will be met by the Phone Activation screen. If they haven't used a smartphone already, they will also receive the *Digital Revolution* advancement.
 
-The Phone Activation screen is very simple, it displays a list of randomly-generated phone numbers for the player to choose from. To select your preferred number, hover your mouse cursor over it and left-click.
-
-After selecting your number, the words "Phone Activated" will appear briefly before taking the player to the Home Screen.
+After the player selects their desired number, the words "Phone Activated" will appear briefly before taking the player to the Home Screen.
 
 ### Home Screen
 <img src="https://i.imgur.com/bvP9G4I.png" width=300>
