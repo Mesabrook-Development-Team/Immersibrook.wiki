@@ -14,8 +14,8 @@
 * [Caramella](https://github.com/RavenholmZombie/Immersibrook/wiki/Foods-and-Drinks#caramella-caramel-filled-milk-chocolate-bar)
 * [NUT Bar](https://github.com/RavenholmZombie/Immersibrook/wiki/Foods-and-Drinks#nut-milk-chocolate-bar-with-peanuts)
 * [Krisp! Bar](https://github.com/RavenholmZombie/Immersibrook/wiki/Foods-and-Drinks#krisp-milk-chocolate-and-peanut-butter-wafer-bar)
-* Chocolate Truffles
-* Peppermint Bark
+* [Chocolate Truffles](https://github.com/RavenholmZombie/Immersibrook/wiki/Foods-and-Drinks#chocolate-truffles)
+* [Peppermint Bark](https://github.com/RavenholmZombie/Immersibrook/wiki/Foods-and-Drinks#peppermint-bark)
 * [Baked Cheese Truss](https://github.com/RavenholmZombie/Immersibrook/wiki/Truss#baked-cheese-truss)
 
 **Drinks**
