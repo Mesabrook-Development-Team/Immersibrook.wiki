@@ -2,18 +2,18 @@
 
 **Food Items**
 
-* Ruby Red Sweet
-* Flavored Candies
-* Lollipops
-* Candy Corn
-* White Chocolate Bar
-* Raven Milk Chocolate Bar
-* Klussbar Peanut Butter Milk Chocolate Bar
-* Sea Serpent Energy Chocolate Bar
-* Strawberry Joy Chocolate Bar
-* Caramella Milk Chocolate Caramel Bar
-* NUT Bar
-* Krisp! Chocolate Bar
+* [Ruby Red Sweet](https://github.com/RavenholmZombie/Immersibrook/wiki/Foods-and-Drinks#ruby-red-sweet)
+* [Flavored Candies](https://github.com/RavenholmZombie/Immersibrook/wiki/Foods-and-Drinks#flavored-candies)
+* [Lollipops](https://github.com/RavenholmZombie/Immersibrook/wiki/Foods-and-Drinks#lollipops)
+* [Candy Corn](https://github.com/RavenholmZombie/Immersibrook/wiki/Foods-and-Drinks#candy-corn)
+* [White Chocolate Bar](https://github.com/RavenholmZombie/Immersibrook/wiki/Foods-and-Drinks#white-chocolate-bar)
+* [Raven Milk Chocolate Bar](https://github.com/RavenholmZombie/Immersibrook/wiki/Foods-and-Drinks#raven-milk-chocolate-bar)
+* [Klussbar Milk Chocolate Peanut Butter Bar](https://github.com/RavenholmZombie/Immersibrook/wiki/Foods-and-Drinks#klussbar-peanut-butter-milk-chocolate-bar)
+* [Sea Serpent Coffee Chocolate Bar](https://github.com/RavenholmZombie/Immersibrook/wiki/Foods-and-Drinks#sea-serpent-coffee-chocolate-bar)
+* [Strawberry Joy](https://github.com/RavenholmZombie/Immersibrook/wiki/Foods-and-Drinks#strawberry-joy-strawberry-jam-filled-milk-chocolate-bar)
+* [Caramella](https://github.com/RavenholmZombie/Immersibrook/wiki/Foods-and-Drinks#caramella-caramel-filled-milk-chocolate-bar)
+* [NUT Bar](https://github.com/RavenholmZombie/Immersibrook/wiki/Foods-and-Drinks#nut-milk-chocolate-bar-with-peanuts)
+* [Krisp! Bar](https://github.com/RavenholmZombie/Immersibrook/wiki/Foods-and-Drinks#krisp-milk-chocolate-and-peanut-butter-wafer-bar)
 * Chocolate Truffles
 * Peppermint Bark
 * [Baked Cheese Truss](https://github.com/RavenholmZombie/Immersibrook/wiki/Truss#baked-cheese-truss)
