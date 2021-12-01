@@ -121,3 +121,17 @@ Added by the Late 2021 Update, the Krisp! bar is a multi-use food item, meaning 
 Krisp! is inspired by either Butterfinger, a favorite of timelady_zoe.
 
 *Warning: Contains nuts.*
+***
+## Chocolate Truffles
+
+<img src="https://media.discordapp.net/attachments/914122006029541437/915435749753643168/ezgif.com-gif-maker.gif" width=32>
+
+Added by the Late 2021 Update, Milk and White Chocolate Truffles serve as another use for White Chocolate and Pam's Harvestcraft's Milk Chocolate.
+
+Combining nine of the same flavored Truffle in a Crafting Table will create a retail box of them that can be placed in the world and right clicked to dispense them.
+***
+## Peppermint Bark
+
+<img src="https://media.discordapp.net/attachments/914122006029541437/915436414831829032/peppermint_bark.png" width=32>
+
+Added by the Late 2021 Update, Peppermint Bark is a festive wintertime treat made of White Chocolate and Pam's Harvestcraft's Peppermints.
