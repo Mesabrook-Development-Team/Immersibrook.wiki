@@ -129,6 +129,8 @@ Krisp! is inspired by either Butterfinger, a favorite of timelady_zoe.
 Added by the Late 2021 Update, Milk and White Chocolate Truffles serve as another use for White Chocolate and Pam's Harvestcraft's Milk Chocolate.
 
 Combining nine of the same flavored Truffle in a Crafting Table will create a retail box of them that can be placed in the world and right clicked to dispense them.
+
+The truffles are inspired by Lindt Lindor's truffles.
 ***
 ## Peppermint Bark
 
