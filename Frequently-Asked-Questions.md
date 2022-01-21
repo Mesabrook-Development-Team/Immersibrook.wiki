@@ -28,6 +28,13 @@ _A: You can, but Immersibrook may not function properly due to it having certain
 
 ***
 
+**Q: I want to use some Immersibrook's code for my own works. What branch do I pull from?**
+
+_A: We strongly recommend pulling from the latest public release branch._
+
+***
+
+
 **Q: Where did you find the various floor textures?**
 
 _A: A lot of the floor textures were made in-house for use in Immersibrook. Others came from Google Images and are credited._
