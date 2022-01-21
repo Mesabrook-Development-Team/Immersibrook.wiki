@@ -36,7 +36,7 @@ _A: We strongly recommend pulling from the latest public release branch._
 
 **Q: If I use some of Immersibrook's code or assets, do I need to provide credit?**
 
-_A: Immersibrook is open source, so no. But it would be nice._
+_A: Immersibrook is open source, so no. But it would be appreciated if you did._
 
 ***
 
