@@ -1,5 +1,7 @@
 <img src="https://i.imgur.com/9BnoN5B.png" width="500">
 
+## NOTICE: We are in the process of updating and rewriting most of this wiki. Please bear with us.
+
 ***
 # Welcome to the Immersibrook Wiki!
 
