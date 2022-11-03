@@ -26,7 +26,7 @@
 * [Night Vision Goggles](https://github.com/RavenholmZombie/Immersibrook/wiki/Night-Vision-Goggles)
 * [First Aid Kit](https://github.com/RavenholmZombie/Immersibrook/wiki/First-Aid-Kit)
 * [Sods](https://github.com/RavenholmZombie/Immersibrook/wiki/Sods)
-* [Ban Hammers](https://github.com/RavenholmZombie/Immersibrook/wiki/Levi's-Ban-Hammer)
+* [Ban Hammers](https://github.com/RavenholmZombie/Immersibrook/wiki/Ban-Hammer)
 * [Cane of Distinction](https://github.com/RavenholmZombie/Immersibrook/wiki/Cane-of-Distinction)
 * [Music Discs](https://github.com/RavenholmZombie/Immersibrook/wiki/Music-Discs)
 * [Smartphones](https://github.com/RavenholmZombie/Immersibrook/wiki/Smartphones)
