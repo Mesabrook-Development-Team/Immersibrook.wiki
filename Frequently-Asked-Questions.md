@@ -61,3 +61,9 @@ _A: Head over to the [Issues](https://github.com/RavenholmZombie/Immersibrook/is
 **Q: Can I suggest new features for Immersibrook?**
 
 _A: We're currently not taking suggestions. In the future, we will allow suggestions._
+
+***
+
+**Q: Why are you doing pre-releases?**
+
+_A: We've opted to run pre-release versions of The Technology Update on Mesabrook in order to gain access to useful and important features. Once all planned features have been implemented, Mesabrook will run 1.0.0 and development on the next major version will begin._
