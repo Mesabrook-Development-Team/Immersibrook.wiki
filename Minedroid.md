@@ -9,7 +9,7 @@ _Maddalena Mux McMinedroid, Minedroid's mascot._
 
 Minedroid is the operating system that powers Immersibrook's [smartphones](https://github.com/RavenholmZombie/Immersibrook/wiki/Smartphones).
 
-It is currently at version 0.1.2 and is expected to debut with the Late 2021 Update (formerly the Fall 2021 Update) later this year.
+It is currently at version 0.1.1 and is expected to debut with the Late 2021 Update (formerly the Fall 2021 Update) later this year.
 
 
 ***
@@ -21,11 +21,11 @@ Currently, Minedroid has the following functionality:
 
 ### Planned Features
 
-The following features are planned to debut with the Late 2021 Update:
-1. An Address Book/Phonebook app.
-2. A Settings app.
+The following features are planned to debut with the Technology Update:
+1. An Address Book/Phonebook app [Implemented]
+2. A Settings app. [Implemented]
 3. A Messages app.
-4. A means of securing the device (presumably a Lock Screen with PIN, this is still being discussed).
+4. A means of securing the device (presumably a Lock Screen with PIN, this is still being discussed). [Implemented]
 
 ***
 ## Phone Activation and Home Screen
