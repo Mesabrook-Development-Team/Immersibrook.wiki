@@ -18,3 +18,7 @@ While it does not share the normal shape of the other Food Cube blocks, it is ac
 ## Crafting
 
 Food Cube crafting follows the normal conventions for Ore Storage blocks _(nine food items to make a cube)_ and can be broken back down by placing them inside a Crafting Table.
+
+## Pam's Harvestcraft Compatibility
+
+It is possible to craft large storage versions of many Harvestcraft pies.
