@@ -1,8 +1,6 @@
-<img src="https://i.imgur.com/HJnLPGd.png" width="500">
+<img src="https://i.imgur.com/oCc3xzv.gif" width="150">
 
-<img src="https://i.imgur.com/FHM6z8a.png" width="500">
-
-_All of Immersibrook's floor tile blocks as of version 0.0.7_
+_All of Immersibrook's floor tile blocks as of version 1.0.0.7_
 
 ***
 # Floor Tiles
