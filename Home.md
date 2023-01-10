@@ -22,7 +22,7 @@
 * [Pillars and Columns](https://github.com/RavenholmZombie/Immersibrook/wiki/Pillars-and-Columns)
 
 ### Items
-* [Safety Vests](https://github.com/RavenholmZombie/Immersibrook/wiki/Safety-Vests)
+* [Safety Vests](https://github.com/RavenholmZombie/Immersibrook/wiki/Personal-Protective-Equipment#high-visibility-safety-vests)
 * [Night Vision Goggles](https://github.com/RavenholmZombie/Immersibrook/wiki/Night-Vision-Goggles)
 * [First Aid Kit](https://github.com/RavenholmZombie/Immersibrook/wiki/First-Aid-Kit)
 * [Sods](https://github.com/RavenholmZombie/Immersibrook/wiki/Sods)
@@ -30,7 +30,7 @@
 * [Cane of Distinction](https://github.com/RavenholmZombie/Immersibrook/wiki/Cane-of-Distinction)
 * [Music Discs](https://github.com/RavenholmZombie/Immersibrook/wiki/Music-Discs)
 * [Smartphones](https://github.com/RavenholmZombie/Immersibrook/wiki/Smartphones)
-* [Hard Hat](https://github.com/RavenholmZombie/Immersibrook/wiki/Hard-Hat)
+* [Hard Hat](https://github.com/RavenholmZombie/Immersibrook/wiki/Personal-Protective-Equipment#hard-hat)
 * [Rubber Ducky](https://github.com/RavenholmZombie/Immersibrook/wiki/Rubber-Ducky)
 
 ### Recipes
