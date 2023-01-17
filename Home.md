@@ -20,6 +20,7 @@
 * [Plastiglass](https://github.com/RavenholmZombie/Immersibrook/wiki/Plastiglass)
 * [Trusses](https://github.com/RavenholmZombie/Immersibrook/wiki/Truss)
 * [Pillars and Columns](https://github.com/RavenholmZombie/Immersibrook/wiki/Pillars-and-Columns)
+* [Dyed Blocks](https://github.com/RavenholmZombie/Immersibrook/wiki/Dyed-Blocks)
 
 ### Items
 * [Safety Vests](https://github.com/RavenholmZombie/Immersibrook/wiki/Personal-Protective-Equipment#high-visibility-safety-vests)
