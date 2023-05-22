@@ -1,6 +1,6 @@
 **Q: Why is it called Immersibrook?**
 
-_A: Immersibrook is a contraction of the words Immersive and Mesabrook. The name was suggested by TrainDevil as a parody of the Immersive mod naming scheme that's become popular over the past few years (Immersive Engineering, Immersive Vehicles, etc)._
+_A: Immersibrook is a contraction of the words Immersive and Mesabrook. It is a parody of the Immersive mod naming scheme that's become popular over the past few years (Immersive Engineering, Immersive Vehicles, etc)._
 
 ***
 
