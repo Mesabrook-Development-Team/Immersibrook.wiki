@@ -9,7 +9,7 @@ _Maddalena Mux McMinedroid, Minedroid's mascot._
 
 Minedroid is the operating system that powers Immersibrook's [smartphones](https://github.com/RavenholmZombie/Immersibrook/wiki/Smartphones).
 
-It is currently at version 0.1.1 and is expected to debut with the Late 2021 Update (formerly the Fall 2021 Update) later this year.
+As of August 2023, it is currently at version 1.0.0.10.
 
 
 ***
@@ -18,14 +18,8 @@ It is currently at version 0.1.1 and is expected to debut with the Late 2021 Upd
 Currently, Minedroid has the following functionality:
 1. The ability to make and receive phone calls as well as interact with conference calls.
 2. Assign the device a unique phone number.
-
-### Planned Features
-
-The following features are planned to debut with the Technology Update:
-1. An Address Book/Phonebook app [Implemented]
-2. A Settings app. [Implemented]
-3. A Messages app.
-4. A means of securing the device (presumably a Lock Screen with PIN, this is still being discussed). [Implemented]
+3. The ability to receive Wireless Emergency Alert messages.
+4. A simple calculator app.
 
 ***
 ## Phone Activation and Home Screen
@@ -39,7 +33,7 @@ After the player selects their desired number, the words "Phone Activated" will 
 **Note:** The player needs to be in range of a Cell Tower in order to successfully activate a Minedroid phone. Attempting to activate while out of coverage will return an error stating that the phone is out of range.
 
 ### Home Screen
-<img src="https://i.imgur.com/bvP9G4I.png" width=300>
+<img src="https://i.imgur.com/jCc9WSI.gif" width=300>
 
 The Home Screen is Minedroid's main interface. It's where the user can access all elements of their device through app icons on this interface.
 It will also display a wallpaper that the user will be able to change through the Settings app.
@@ -48,6 +42,7 @@ The Home Screen is made up of three components: The Apps Board, Top Status Bar, 
 * The Apps Board is where icons leading to Minedroid apps can be located.
 * The Top Status Bar shows the in-game time and has a meter for the phone's Signal Strength.
 * The Bottom Button Bar consists of a black bar with a centered circular Home button. Clicking that button from within any app will return the user to the Home Screen.
+* The design of the icons, menu bars, and Home button will change depending on which theme is active.
 
 ***
 ### Phone App
